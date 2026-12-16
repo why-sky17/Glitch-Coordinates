@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "coordglitchmixincheck",
+  "version": "1",
+  "environment": "client",
+  "entrypoints": { "preLaunch": ["mixincheck.MixinCheck"] }
+}
